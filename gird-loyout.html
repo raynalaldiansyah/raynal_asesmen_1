@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid Layout</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: grid;
+      grid-template-areas:
+        "header header"
+        "aside main"
+        "nav main"
+        "footer footer";
+      grid-template-rows: 1fr 2fr 2fr 1fr;
+      grid-template-columns: 1fr 2fr;
+      gap: 5px;
+    }
+
+    header {
+      grid-area: header;
+      background: violet;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    aside {
+      grid-area: aside;
+      background: dodgerblue;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    nav {
+      grid-area: nav;
+      background: crimson;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    main {
+      grid-area: main;
+      background: burlywood;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    footer {
+      grid-area: footer;
+      background: #555;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    @media screen and ( max-width: 425px){
+      .container {
+        width: 80%;
+        margin: 50px auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, 1fr);
+        grid-template-areas:
+        "header header"
+        "nav nav"
+        "aside aside"
+        "main main"
+        "footer footer"
+      }
+      
+    }
+  </style>
+</head>
+<body>
+  <header>HEADER</header>
+  <aside>ASIDE</aside>
+  <nav>NAV</nav>
+  <main>MAIN</main>
+  <footer>FOOTER</footer>
+</body>
+</html>

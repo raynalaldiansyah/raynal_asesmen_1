@@ -1,0 +1,114 @@
+header {
+    background-color: #EEEE;
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 20px;
+    padding-top: 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header .left {
+    color: green;
+}
+
+header .user {
+    color: green;
+}
+
+nav {
+    background-color: green;
+    text-align: right;
+    height: 50px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0 5px;
+}
+
+nav ul li:hover {
+    background-color: #0078aa;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    height: 50px;
+    line-height: 50px;
+    padding: 0 10px;
+}
+
+.container-main {
+    /* width: 500px; */
+    margin: 20px auto;
+    padding: 0 20px;
+    justify-content: center;
+    padding-left: 60px;
+}
+
+.hero-left {
+    color: green;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 350px);
+    gap: 20px;
+}
+
+.card {
+    width: 20pxs;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: green;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+    margin-bottom: 0;
+}
+
+html,
+body {
+    padding: 0;
+    margin: 0;
+}
+
+
+footer {
+    font-family: sans-serif;
+    background-color: #ffffff;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #2e7d32;
+    color: white;
+}
